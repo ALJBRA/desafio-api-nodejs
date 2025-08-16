@@ -1,0 +1,49 @@
+Passo a passo, anotações do curso.
+
+1- npm init -y
+
+Frameworks fazem a abstração de rotas e outros recursos
+Laravel/Rails/Django => NestJS/Adonis
+Lumen/Sinatra/Flask/FastAPI => Express/Fastify/Hono/Hapi/Koa
+
+2- npm i fastify (Mais rápido e mais mantido) NestJS muito opinado.
+
+3-  Criar o comando para rodar o sistema
+ "scripts": {
+    "dev": "node --watch server.js"
+  },
+
+Iniciando a utilização de Typescript
+
+4- npm i typescript @types/node -D
+5- npx tsc --init
+
+Procurar por tsconfig bases - repositorio MS - versão do node.
+
+https://github.com/tsconfig/bases/blob/main/bases/node22.json
+
+Logger fastify
+
+const server = fastify({
+    logger: true,
+});
+
+Formatar resultado console
+6- npm i pino-pretty
+
+ORM
+7- npm i drizzle-kit -D
+8- npm i drizzle-orm pg
+
+Comandos de banco de dados
+09- npx drizzle-kit generate
+10- npx drizzle-kit migrate
+11- npx drizzle-kit studio
+
+Validação
+12- npm i zod fastify-type-provider-zod
+
+Documentação
+13- npm i @fastify/swagger @fastify/swagger-ui
+14- npm i @scalar/fastify-api-reference
+

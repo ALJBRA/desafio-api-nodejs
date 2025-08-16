@@ -1,0 +1,26 @@
+POST http://localhost:3333/courses
+Content-Type: application/json
+
+{
+    "title": "Curso de Cobol",
+    "description": "Curso de Cobol avançado"
+}
+
+###
+GET http://localhost:3333/courses
+
+### Busca Condicional
+GET http://localhost:3333/courses?orderBy=title&page=2
+###
+GET http://localhost:3333/courses/57b9c26a-fbd1-4ce4-a339-fbaf8507e125
+###
+PATCH http://localhost:3333/courses/8d954c89-c6fe-426a-8f40-d34eee8e8afd
+Content-Type: application/json
+
+{
+    "title": "Alterado Curso de Angular",
+    "description": "Descrição do curso de Angular"
+}
+###
+DELETE http://localhost:3333/courses/8d954c89-c6fe-426a-8f40-d34eee8e8afd
+###
