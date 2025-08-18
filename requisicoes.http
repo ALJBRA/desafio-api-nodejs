@@ -2,7 +2,7 @@ POST http://localhost:3333/courses
 Content-Type: application/json
 
 {
-    "title": "Curso de Cobol",
+    "title": "Curso de Cobol 3",
     "description": "Curso de Cobol avançado"
 }
 
@@ -10,7 +10,11 @@ Content-Type: application/json
 GET http://localhost:3333/courses
 
 ### Busca Condicional
-GET http://localhost:3333/courses?orderBy=title&page=2
+GET http://localhost:3333/courses?orderBy=title&page=1
+
+### Busca Condicional
+GET http://localhost:3333/courses?search=cobol
+
 ###
 GET http://localhost:3333/courses/57b9c26a-fbd1-4ce4-a339-fbaf8507e125
 ###

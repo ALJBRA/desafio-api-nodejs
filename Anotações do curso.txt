@@ -47,3 +47,10 @@ Documentação
 13- npm i @fastify/swagger @fastify/swagger-ui
 14- npm i @scalar/fastify-api-reference
 
+Gerar dados
+15- npm i @faker-js/faker -D
+
+Testes
+16- npm i vitest -D
+17- npm i supertest -D @types/supertest -D
+18- npm i dotenv-cli -D
